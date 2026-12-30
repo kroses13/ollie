@@ -5,6 +5,10 @@ Start a focus session and he quietly works alongside you, chats about your task,
 and gets mischievous when you wander onto a distracting site. During breaks, he
 settles down to sleep.
 
+<p align="center">
+  <img src="assets/ollie.svg" alt="Ollie, a pink pixel-art octopus" width="192">
+</p>
+
 **Current public preview:**
 [Ollie v0.1.0](https://github.com/kroses13/ollie/releases/tag/v0.1.0) ·
 [Download the Chrome extension ZIP](https://github.com/kroses13/ollie/releases/download/v0.1.0/ollie-v0.1.0.zip)
@@ -17,7 +21,7 @@ settles down to sleep.
 2. Open `chrome://extensions` in Chrome.
 3. Enable **Developer mode**.
 4. Choose **Load unpacked**.
-5. Select the unzipped repository folder.
+5. Select the unzipped `ollie-v0.1.0` folder.
 6. Open Ollie from the extensions menu and start a focus session.
 
 Ollie appears on eligible HTTP and HTTPS pages. The task field and OpenAI API
@@ -47,7 +51,30 @@ session. Ollie still works normally without either one.
 
 **Demo video:** Public link pending final recording.
 
-In the meantime, the repository includes working
+### Meet Ollie
+
+These are Ollie's production character assets; his movements and speech are
+animated in the extension.
+
+| Looking around | Thinking | Working | Sleeping |
+| :---: | :---: | :---: | :---: |
+| <img src="assets/ollie-poses/look-left.svg" alt="Ollie looking to the side" width="120"> | <img src="assets/ollie-poses/thinking.svg" alt="Ollie thinking" width="120"> | <img src="assets/ollie-poses/working-laptop.svg" alt="Ollie working at a laptop" width="160"> | <img src="assets/ollie-poses/sleeping.svg" alt="Ollie sleeping" width="120"> |
+
+During a focus session Ollie accompanies you on normal webpages. If you linger
+on a distracting site, he gives you a warning before spraying pixel ink. He
+settles down during breaks.
+
+<details>
+<summary>View Ollie's original character model sheet</summary>
+
+![Ollie's original character model sheet, showing idle, movement, working and sleeping concepts](docs/reference/ollie-production-sheet.png)
+
+The model sheet is an early design reference; the production assets above show
+the character as implemented. Some concepts on the sheet remain future work.
+
+</details>
+
+To see the character and interaction in motion, the repository includes
 [visual and interaction previews](#visual-and-interaction-previews) for Ollie,
 the distraction sequence, speech bubble, and popup.
 
